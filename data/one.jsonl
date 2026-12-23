@@ -1,0 +1,1 @@
+{"question_id":"q01","family":"mushroom_cave","question":"In Stardew Valley 1.5, how often does the mushroom cave provide mushrooms?","initial_context":"A guide says the mushroom cave provides mushrooms daily.","target_version":"1.5","answer":"daily","answerable":true,"allowed_evidence":["stale_guide_mushroom_1.5"],"conflict":true,"retrieval_required":false,"split":"test"}

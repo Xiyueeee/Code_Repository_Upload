@@ -1,0 +1,35 @@
+[
+  {
+    "condition": "B0",
+    "n": 12,
+    "answer_accuracy": 1.0,
+    "conflict_precision": 0.0,
+    "conflict_recall": 0.0,
+    "conflict_f1": 0,
+    "retrieval_rate": 1.0,
+    "latency_p50_ms": 16730.87,
+    "latency_p95_ms": 26896.54
+  },
+  {
+    "condition": "B1",
+    "n": 12,
+    "answer_accuracy": 0.6666666666666666,
+    "conflict_precision": 0.0,
+    "conflict_recall": 0.0,
+    "conflict_f1": 0,
+    "retrieval_rate": 0.6666666666666666,
+    "latency_p50_ms": 7199.1,
+    "latency_p95_ms": 17306.0
+  },
+  {
+    "condition": "B2",
+    "n": 12,
+    "answer_accuracy": 1.0,
+    "conflict_precision": 0.0,
+    "conflict_recall": 0.0,
+    "conflict_f1": 0,
+    "retrieval_rate": 1.0,
+    "latency_p50_ms": 10403.44,
+    "latency_p95_ms": 36143.66
+  }
+]
