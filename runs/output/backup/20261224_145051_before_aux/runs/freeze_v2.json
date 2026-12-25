@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "data/corpus_v2.jsonl": "fecaba7cea6702a8898f3830238f68170807c87628978271afb05e8bc70676d3",
+    "data/dev_v2.jsonl": "6ec722ff8eec60aa268c70b34ecf5525fc17602927eccd85fa57b59905a34f74",
+    "data/test_v2.jsonl": "d718d1bb6c94606885b85c00f7d2c64a36584142220c1f7f52beb62072f015bc",
+    "src/study.py": "3342ec34fed120a1820a02c2e3641daff4eb9ae272a4dbe11d492ee599b0247b",
+    "src/d11.py": "856942f18e50e5d5017393c3183f4d77317909638bf18afb0e27532e30bc2216",
+    "src/score_v2.py": "c91d4dfe0a3c7b3a18d5a2cf3b920e11332fe7a78c1c2cbb20988578be92cca4",
+    "src/build_dataset.py": "a1b6fb5e72108cf8deb7927f6da0f0505e8150361eaa3a40ac8d28ca5010d00d"
+  },
+  "schedule_seeds": [
+    29,
+    71
+  ],
+  "api_seed_requested": [
+    29,
+    71
+  ],
+  "api_model": "deepseek-ai/DeepSeek-V3.2",
+  "temperature": 0,
+  "max_tokens": 160,
+  "candidate_k": 8,
+  "retrieval_k": 3,
+  "freeze_utc": "2026-12-06T12:24:24Z"
+}

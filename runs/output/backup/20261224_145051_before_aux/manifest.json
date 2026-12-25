@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-24T06:50:51Z",
+  "frozen_sha256": {
+    "data/corpus_v2.jsonl": "fecaba7cea6702a8898f3830238f68170807c87628978271afb05e8bc70676d3",
+    "data/dev_v2.jsonl": "6ec722ff8eec60aa268c70b34ecf5525fc17602927eccd85fa57b59905a34f74",
+    "data/test_v2.jsonl": "d718d1bb6c94606885b85c00f7d2c64a36584142220c1f7f52beb62072f015bc",
+    "src/study.py": "3342ec34fed120a1820a02c2e3641daff4eb9ae272a4dbe11d492ee599b0247b",
+    "src/d11.py": "856942f18e50e5d5017393c3183f4d77317909638bf18afb0e27532e30bc2216",
+    "src/score_v2.py": "c91d4dfe0a3c7b3a18d5a2cf3b920e11332fe7a78c1c2cbb20988578be92cca4",
+    "src/build_dataset.py": "a1b6fb5e72108cf8deb7927f6da0f0505e8150361eaa3a40ac8d28ca5010d00d"
+  },
+  "copied": [
+    "data/corpus_v2.jsonl",
+    "data/dev_v2.jsonl",
+    "data/test_v2.jsonl",
+    "src/study.py",
+    "src/d11.py",
+    "src/score_v2.py",
+    "src/build_dataset.py",
+    "runs/freeze_v2.json",
+    "runs/test_v2.jsonl",
+    "runs/summary_v2.json"
+  ],
+  "note": "Original files were not modified. Restore by copying back from this directory."
+}

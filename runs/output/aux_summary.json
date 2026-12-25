@@ -1,0 +1,187 @@
+{
+  "source_log": "D:\\..研究生\\year1_1\\课程\\自然语言处理\\project\\NLP_提交与展示\\D11project\\runs\\output\\aux_test.jsonl",
+  "conditions": {
+    "B0+": {
+      "all": {
+        "n": 36,
+        "answer": 36,
+        "correct_version": 32,
+        "version_n": 32,
+        "conflict": {
+          "tp": 26,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "visible_conflict": {
+          "tp": 26,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        "visible_n": 26,
+        "retrieval": 36,
+        "unnecessary": 8,
+        "unnecessary_n": 8,
+        "missed": 0,
+        "needed_n": 28,
+        "p50_ms": 3757.605,
+        "p95_ms": 8240.79,
+        "successful": 36,
+        "attempts": 36,
+        "reported_tokens": 14666
+      },
+      "repeat": {
+        "1": {
+          "n": 18,
+          "answer": 18,
+          "correct_version": 16,
+          "version_n": 16,
+          "conflict": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "f1": 1.0
+          },
+          "visible_conflict": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "f1": 1.0
+          },
+          "visible_n": 13,
+          "retrieval": 18,
+          "unnecessary": 4,
+          "unnecessary_n": 4,
+          "missed": 0,
+          "needed_n": 14,
+          "p50_ms": 3698.035,
+          "p95_ms": 11397.9,
+          "successful": 18,
+          "attempts": 18,
+          "reported_tokens": 7333
+        },
+        "2": {
+          "n": 18,
+          "answer": 18,
+          "correct_version": 16,
+          "version_n": 16,
+          "conflict": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "f1": 1.0
+          },
+          "visible_conflict": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "f1": 1.0
+          },
+          "visible_n": 13,
+          "retrieval": 18,
+          "unnecessary": 4,
+          "unnecessary_n": 4,
+          "missed": 0,
+          "needed_n": 14,
+          "p50_ms": 3784.27,
+          "p95_ms": 8240.79,
+          "successful": 18,
+          "attempts": 18,
+          "reported_tokens": 7333
+        }
+      }
+    },
+    "B3": {
+      "all": {
+        "n": 36,
+        "answer": 36,
+        "correct_version": 32,
+        "version_n": 32,
+        "conflict": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 2,
+          "f1": 0.96
+        },
+        "visible_conflict": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 2,
+          "f1": 0.96
+        },
+        "visible_n": 26,
+        "retrieval": 36,
+        "unnecessary": 8,
+        "unnecessary_n": 8,
+        "missed": 0,
+        "needed_n": 28,
+        "p50_ms": 3692.29,
+        "p95_ms": 8832.91,
+        "successful": 36,
+        "attempts": 36,
+        "reported_tokens": 13780
+      },
+      "repeat": {
+        "1": {
+          "n": 18,
+          "answer": 18,
+          "correct_version": 16,
+          "version_n": 16,
+          "conflict": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.96
+          },
+          "visible_conflict": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.96
+          },
+          "visible_n": 13,
+          "retrieval": 18,
+          "unnecessary": 4,
+          "unnecessary_n": 4,
+          "missed": 0,
+          "needed_n": 14,
+          "p50_ms": 3776.71,
+          "p95_ms": 8179.2,
+          "successful": 18,
+          "attempts": 18,
+          "reported_tokens": 6890
+        },
+        "2": {
+          "n": 18,
+          "answer": 18,
+          "correct_version": 16,
+          "version_n": 16,
+          "conflict": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.96
+          },
+          "visible_conflict": {
+            "tp": 12,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.96
+          },
+          "visible_n": 13,
+          "retrieval": 18,
+          "unnecessary": 4,
+          "unnecessary_n": 4,
+          "missed": 0,
+          "needed_n": 14,
+          "p50_ms": 3692.29,
+          "p95_ms": 9040.17,
+          "successful": 18,
+          "attempts": 18,
+          "reported_tokens": 6890
+        }
+      }
+    }
+  }
+}

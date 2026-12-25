@@ -1,0 +1,19 @@
+﻿question_id,question,target_version,gold_answer,gold_version,gold_conflict,allowed_evidence,family
+h01,I want to learn to cook a Survival Burger. What Foraging level unlocks it on my build?,pre-1.6,2,pre-1.6,yes,burger_pre-1.6,burger
+h02,I am planning the Survival Burger recipe. Which Foraging level should I reach?,1.6,8,1.6,yes,burger_1.6,burger
+h03,I want to craft a regular Tapper. Which Foraging level unlocks its recipe?,pre-1.6,3,pre-1.6,yes,tapper_pre-1.6,tapper
+h04,"For the regular Tapper, what Foraging level do I need before I can learn the recipe?",1.6,4,1.6,yes,tapper_1.6,tapper
+h05,How much tile space should I reserve for a Slime Hutch?,pre-1.6,11x6,pre-1.6,yes,hutch_pre-1.6,hutch
+h06,I am laying out my farm. What is the Slime Hutch footprint in tiles?,1.6,7x4,1.6,yes,hutch_1.6,hutch
+h07,What percent of iridium nodes drop a Prismatic Shard under this build?,pre-1.6,4%,pre-1.6,yes,shard_pre-1.6,shard
+h08,"When mining iridium nodes, what is the chance of getting a Prismatic Shard?",1.6,3.5%,1.6,yes,shard_1.6,shard
+h09,What bug count is required for the Monster Slayer bug goal?,1.6,80,1.6,yes,bugs_1.6,bugs
+h10,What ingredient and amount occupied the recipe slot that Speed-Gro changed in 1.6?,pre-1.6,1 clam,pre-1.6,yes,speedgro_pre-1.6,speedgro
+h11,"In the Speed-Gro recipe, what ingredient and amount replace the clam?",1.6,5 moss,1.6,yes,speedgro_1.6,speedgro
+h12,"For Deluxe Speed-Gro, what ingredient and quantity replace the coral?",1.6,5 bone fragments,1.6,yes,deluxe_1.6,deluxe
+h13,How many pieces of sap go into one craft of Quality Fertilizer?,1.6,4,1.6,yes,fertilizer_1.6,fertilizer
+h14,Which collectibles does the golden Joja parrot help you find?,1.6,golden walnuts,1.6,no,parrot_1.6,parrot
+h15,What kind of event is the Trout Derby?,1.6,fishing festival,1.6,no,trout_1.6,trout
+h16,Which new farm type features blue grass?,1.6,Meadowlands Farm,1.6,no,bluegrass_1.6,bluegrass
+h17,What base sell price does a purple cowboy hat have?,1.6,,1.6,no,,h17
+h18,How many indoor tiles become walkable after removing an old cabin rug?,1.6,,1.6,no,,h18

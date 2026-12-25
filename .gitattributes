@@ -1,0 +1,8 @@
+# Retain the exact line endings used to compute the frozen artifact hashes.
+/data/corpus_v2.jsonl -text
+/data/dev_v2.jsonl -text
+/data/test_v2.jsonl -text
+/src/study.py -text
+/src/d11.py -text
+/src/score_v2.py -text
+/src/build_dataset.py -text

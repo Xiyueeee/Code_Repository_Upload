@@ -1,0 +1,187 @@
+{
+  "paired_f1_bootstrap": {
+    "n_pairs": 36,
+    "f1_a": 0.96,
+    "f1_b": 0.96,
+    "delta": 0.0,
+    "ci95": [
+      -0.0833,
+      0.0832
+    ],
+    "n_boot": 5000,
+    "seed": 29
+  },
+  "mcnemar_exact": {
+    "a_only": 2,
+    "b_only": 2,
+    "n_discordant": 4,
+    "p_two_sided": 1.0
+  },
+  "failures": {
+    "B0": [
+      {
+        "repeat": 1,
+        "question_id": "h07",
+        "failure_type": "visible_not_reported"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h07",
+        "failure_type": "visible_not_reported"
+      }
+    ],
+    "B0+": [],
+    "B1": [
+      {
+        "repeat": 1,
+        "question_id": "h04",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h07",
+        "failure_type": "visible_not_reported"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h08",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h12",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h04",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h08",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h12",
+        "failure_type": "not_visible"
+      }
+    ],
+    "B2": [
+      {
+        "repeat": 1,
+        "question_id": "h01",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h03",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h04",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h05",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h07",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h08",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h10",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h11",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 1,
+        "question_id": "h12",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h01",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h03",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h04",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h05",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h07",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h08",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h10",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h11",
+        "failure_type": "not_visible"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h12",
+        "failure_type": "not_visible"
+      }
+    ],
+    "B3": [
+      {
+        "repeat": 1,
+        "question_id": "h12",
+        "failure_type": "visible_not_reported"
+      },
+      {
+        "repeat": 2,
+        "question_id": "h12",
+        "failure_type": "visible_not_reported"
+      }
+    ]
+  },
+  "cost": {
+    "calls": 72,
+    "prompt_tokens": 25378,
+    "completion_tokens": 3068,
+    "estimated_cny": 0.1199,
+    "pricing": {
+      "prompt": 4.0,
+      "completion": 6.0
+    }
+  },
+  "note": "Bootstrap resamples (repeat, question) pairs from the frozen 18-question holdout; McNemar uses discordant conflict-flag pairs. Both are descriptive, not a claim of population-level significance."
+}

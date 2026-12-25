@@ -1,0 +1,15 @@
+{
+  "n_items": 18,
+  "annotators": {
+    "filled_A": {
+      "answer_match_rate": 0.9444,
+      "version_match_rate": 0.8889,
+      "conflict_match_rate": 1.0,
+      "conflict_kappa_vs_gold": 1.0,
+      "disagreements": [
+        "h04"
+      ]
+    }
+  },
+  "pairwise": {}
+}
