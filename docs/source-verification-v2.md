@@ -1,6 +1,6 @@
 # Source verification for the frozen D11 corpus
 
-The experiment used the official PC 1.6 changelog, released on 19 March 2024. It supplies both values for ten version transitions and one value each for four 1.6 controls. Each frozen record contains a source locator. On 7 December 2026, Codex checked all ten old values against timestamped Stardew Valley Wiki revisions published before 1.6. Each snapshot already presents the old value as a current rule. This is contemporaneous corroboration from a separate source. The comparison does not include a second independently constructed retrieval corpus or a run of the historical game binary. [Official PC 1.6 changelog](https://www.stardewvalley.net/stardew-valley-1-6-update-full-changelog/)
+The experiment used the official PC 1.6 changelog, released on 19 March 2024. It supplies both values for ten version transitions and one value each for four 1.6 controls. Each frozen record contains a source locator. On 7 December 2026, a source check compared all ten old values against timestamped Stardew Valley Wiki revisions published before 1.6. Each snapshot already presents the old value as a current rule. This is contemporaneous corroboration from a separate source. The comparison does not include a second independently constructed retrieval corpus or a run of the historical game binary. [Official PC 1.6 changelog](https://www.stardewvalley.net/stardew-valley-1-6-update-full-changelog/)
 
 | Frozen old record | Pre-1.6 → 1.6 | Snapshot date (UTC) | Where the old value appears | Fixed revision |
 |---|---|---|---|---|
